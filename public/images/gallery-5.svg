@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#102A5C"/><stop offset="1" stop-color="#24459B"/></linearGradient>
+<radialGradient id="glow" cx="0.75" cy="0.2" r="0.7"><stop offset="0" stop-color="#E0B341" stop-opacity="0.35"/><stop offset="1" stop-color="#E0B341" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#fff" stroke-opacity="0.05"/></pattern>
+</defs>
+<rect width="100%" height="100%" fill="url(#bg)"/>
+<rect width="100%" height="100%" fill="url(#grid)"/>
+<rect width="100%" height="100%" fill="url(#glow)"/>
+<g opacity="0.9">
+<polygon points="298.68,367.974 600,269.5428 901.32,367.974" fill="#E0B341" opacity="0.28"/>
+<rect x="321" y="367.974" width="558" height="234.35999999999999" rx="6" fill="#fff" opacity="0.08"/>
+<rect x="365.64" y="396.0972" width="33.48" height="164.052" rx="4" fill="#E0B341" opacity="0.22"/><rect x="452.13" y="396.0972" width="33.48" height="164.052" rx="4" fill="#E0B341" opacity="0.22"/><rect x="538.62" y="396.0972" width="33.48" height="164.052" rx="4" fill="#E0B341" opacity="0.22"/><rect x="625.1099999999999" y="396.0972" width="33.48" height="164.052" rx="4" fill="#E0B341" opacity="0.22"/><rect x="711.5999999999999" y="396.0972" width="33.48" height="164.052" rx="4" fill="#E0B341" opacity="0.22"/><rect x="798.0899999999999" y="396.0972" width="33.48" height="164.052" rx="4" fill="#E0B341" opacity="0.22"/>
+<rect x="287.52" y="602.334" width="624.96" height="18.7488" rx="4" fill="#fff" opacity="0.14"/>
+</g>
+<text x="600" y="707.7959999999999" text-anchor="middle" font-family="Georgia, serif" font-size="41" fill="#fff" opacity="0.92">Inter-house sports</text>
+<text x="600" y="752.7959999999999" text-anchor="middle" font-family="Arial, sans-serif" font-size="20" letter-spacing="3" fill="#E0B341" opacity="0.85">PHOTO PLACEHOLDER · REPLACE IN /public/images</text>
+</svg>
